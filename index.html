@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Simple Homepage</title>
+  <style>
+    :root { --accent: #2563eb; --muted:#6b7280; --bg:#f8fafc; }
+    body { font-family: Inter, system-ui, Arial, sans-serif; margin:0; background:var(--bg); color:#111; }
+    header { background:white; border-bottom:1px solid #e6e9ee; padding:1rem 2rem; display:flex; align-items:center; justify-content:space-between; }
+    .brand { font-weight:700; color:var(--accent); }
+    nav a { margin-left:1rem; color:var(--muted); text-decoration:none; }
+    .container { max-width:900px; margin:2.5rem auto; padding:0 1rem; }
+    .hero { background:white; border-radius:8px; padding:2rem; box-shadow:0 6px 18px rgba(16,24,40,0.06); }
+    h1 { margin:0 0 .5rem 0; }
+    p.lead { margin:0 0 1.25rem 0; color:var(--muted); }
+    .btn { display:inline-block; background:var(--accent); color:white; padding:.6rem .9rem; border-radius:6px; text-decoration:none; }
+    footer { text-align:center; color:var(--muted); font-size:.9rem; margin:3rem 0; }
+    @media (max-width:520px){ header{padding:0.75rem 1rem} .container{margin:1.25rem auto} }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">gkb</div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#features">Features</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero" id="home">
+      <h1>Welcome to MySite</h1>
+      <p class="lead">A minimal, responsive homepage template — easy to customize and extend.</p>
+      <a class="btn" href="#about">Learn more</a>
+    </section>
+
+    <section id="about" style="margin-top:1.5rem">
+      <h2>About</h2>
+      <p style="color:var(--muted)">This simple homepage demonstrates a clean layout with header, hero, and footer. Replace content to make it your own.</p>
+    </section>
+
+    <section id="features" style="margin-top:1rem">
+      <h2>Features</h2>
+      <ul style="color:var(--muted)">
+        <li>Responsive design</li>
+        <li>Reusable components</li>
+        <li>Small, readable CSS</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    © <span id="year"></span> MySite · Built with HTML & CSS
+  </footer>
+
+  <script>
+    // Insert current year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
